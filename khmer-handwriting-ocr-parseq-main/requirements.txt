@@ -1,0 +1,10 @@
+# Tested in Google Colab (T4 GPU, Python 3.13). torch/torchvision come preinstalled in Colab.
+torch>=2.0
+timm==0.9.16
+pytorch-lightning==2.2.0.post0
+nltk
+rapidfuzz
+pandas
+pillow
+numpy
+huggingface_hub

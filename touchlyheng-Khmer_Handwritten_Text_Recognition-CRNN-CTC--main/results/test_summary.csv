@@ -1,0 +1,2 @@
+experiment,augmentation,epoch,decoder,lines,cer_percent,wer_percent,khmer_lines,khmer_cer_percent,latin_lines,latin_cer_percent,mixed_lines,mixed_cer_percent,normalization,word_rule
+2,enhanced,47,CTC prefix beam (10),217,21.702,85.742,215,21.760,0,N/A,2,15.714,NFC,whitespace

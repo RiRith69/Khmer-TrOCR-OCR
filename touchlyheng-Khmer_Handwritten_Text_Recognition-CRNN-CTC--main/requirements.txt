@@ -1,0 +1,8 @@
+# For Python 3.10+ outside Colab. Use matching PyTorch and torchvision builds.
+torch>=2.3
+torchvision>=0.18
+Pillow>=9.1
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+ipython>=8

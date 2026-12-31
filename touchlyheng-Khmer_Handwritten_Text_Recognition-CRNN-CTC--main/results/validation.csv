@@ -1,0 +1,5 @@
+experiment,augmentation,best_epoch,decoder,lines,cer_percent,wer_percent,exact_lines_percent,character_edits
+1,light,44,greedy,194,21.730,85.714,2.577,1389
+1,light,44,CTC prefix beam (10),194,21.715,85.714,2.577,1388
+2,enhanced,47,greedy,194,18.273,77.183,5.670,1168
+2,enhanced,47,CTC prefix beam (10),194,18.023,76.984,6.186,1152
